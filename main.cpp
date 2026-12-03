@@ -54,24 +54,6 @@ void text_contains() {
     (void)found;
 }
 
-void shift_right() {
-    unsigned int n = 256u;
-    unsigned int shifted = n >> 3;
-    (void)shifted;
-}
-
-void vector_max() {
-    std::vector<int> values;
-    values.push_back(11);
-    values.push_back(29);
-    values.push_back(7);
-    int best = values[0];
-    for (std::size_t i = 1; i < values.size(); ++i) {
-        if (values[i] > best) best = values[i];
-    }
-    (void)best;
-}
-
 void merge_text() {
     std::string a = "quiet";
     std::string b = "stone";
@@ -80,9 +62,8 @@ void merge_text() {
 }
 
 extern "C" int golden_hollow();
-extern "C" void lucid_grove();
-extern "C" void hidden_harbor();
-extern "C" void brisk_willow();
+extern "C" void quiet_canyon();
+extern "C" void clever_marble();
 
 int main() {
     count_vowels();
@@ -90,11 +71,8 @@ int main() {
     parity_count();
     sum_odds();
     text_contains();
-    shift_right();
-    vector_max();
     merge_text();
-    lucid_grove();
-    hidden_harbor();
-    brisk_willow();
+    quiet_canyon();
+    clever_marble();
     return golden_hollow();
 }
