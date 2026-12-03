@@ -60,11 +60,29 @@ void shift_right() {
     (void)shifted;
 }
 
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int golden_hollow();
-extern "C" void mellow_delta();
-extern "C" void swift_quartz();
-extern "C" void verdant_lantern();
-extern "C" void hidden_crescent();
+extern "C" void lucid_grove();
+extern "C" void hidden_harbor();
+extern "C" void brisk_willow();
 
 int main() {
     count_vowels();
@@ -73,9 +91,10 @@ int main() {
     sum_odds();
     text_contains();
     shift_right();
-    mellow_delta();
-    swift_quartz();
-    verdant_lantern();
-    hidden_crescent();
+    vector_max();
+    merge_text();
+    lucid_grove();
+    hidden_harbor();
+    brisk_willow();
     return golden_hollow();
 }
